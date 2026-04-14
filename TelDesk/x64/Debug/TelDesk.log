@@ -1,0 +1,47 @@
+﻿  main.cpp
+C:\Users\uwert\Desktop\TelDesk\TelDesk\main.cpp(1,10): error C1083: Не удается открыть файл включение: QApplication: No such file or directory,
+  theme.qss
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(2,1): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(3,5): error C2065: background: необъявленный идентификатор
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(3,18): error C2065: color: необъявленный идентификатор
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(3,23): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(3,25): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(4,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(4,10): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(4,12): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(5,10): error C2143: синтаксическая ошибка: отсутствие ";" перед "-"
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(5,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(5,10): error C2059: синтаксическая ошибка: -
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(5,20): error C2059: синтаксическая ошибка: строка
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(6,1): error C2059: синтаксическая ошибка: }
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(6,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(8,10): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(8,10): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(9,25): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(10,23): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(14,1): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(15,5): error C2065: background: необъявленный идентификатор
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(15,23): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(15,25): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(16,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(16,12): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(16,14): error C2059: синтаксическая ошибка: user-defined literal
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(17,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(17,11): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(17,13): error C2059: синтаксическая ошибка: user-defined literal
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(17,23): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(18,22): error C2059: синтаксическая ошибка: user-defined literal
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(19,1): error C2059: синтаксическая ошибка: }
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(19,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(21,12): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(21,12): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(22,25): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(29,1): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(29,12): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(29,13): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(30,5): error C2065: background: необъявленный идентификатор
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(30,23): error C2059: синтаксическая ошибка: :
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(30,25): error C2014: команда препроцессора не должна начинаться с пробела
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(31,1): error C2059: синтаксическая ошибка: }
+C:\Users\uwert\Desktop\TelDesk\TelDesk\theme.qss(31,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+  Создание кода...
